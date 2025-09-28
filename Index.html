@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+  <html>
+    <head>
+      <title>
+        BOOKSKY
+      </title>
+      <link rel="stylesheet" href="Style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    </head>
+    
+    <body>
+      <div class="navbar">
+        <h1>Book Sky</h1>
+      </div>
+      
+      <div class="container">
+        <div class="book-container">
+          <h2>The Fault In Our Stars</h2>
+          <h4> By John Green</h4>
+          <p>Hazel Grace Lancaster (Shailene Woodley), a 16-year-old cancer patient, meets and falls in love with Gus Waters (Ansel Elgort), a similarly afflicted teen from her cancer support group. Hazel feels that Gus really understands her. They both share the same acerbic wit and a love of books, especially Grace's touchstone, "An Imperial Affliction" by Peter Van Houten. When Gus scores an invitation to meet the reclusive author, he and Hazel embark on the adventure of their brief lives.</p>
+          <button onclick="deletebook(event)">Delete</button>
+        </div>
+        </div>
+      
+        
+     <!--alert box coding starts here-->
+     <!--background box-->
+
+<div class="popup-overlay"></div>
+<!--main alert box-->
+<div class="popup-box">
+  <h2>Add book</h2>
+  <form>
+   <input type="text" placeholder="Book title" id="book-title-input">
+   <input type="text" placeholder="author name" id="book-author-input">
+   <textarea placeholder="summary" id="summary-input"></textarea>
+   <button id="add-book">ADD</button>
+   <button id="cancel-popup">Cancel</button>
+  </form>
+  
+</div>
+<button class="add-popup" id="add-popup-button">+</button>
+    <script src="Script.js"></script>
+    </body>
+  </html>
